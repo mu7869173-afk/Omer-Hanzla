@@ -1,0 +1,6 @@
+{
+  "name": "Umer & Hanzla Watch Co.",
+  "description": "Luxury Watch Collection curated by Umer & Hanzla featuring 3D Hero Carousel, Category Showcase for Men & Women, and Direct WhatsApp Ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
